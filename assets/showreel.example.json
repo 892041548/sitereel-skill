@@ -1,0 +1,62 @@
+{
+  "brand": "知序工作台",
+  "domain": "zhixu.app",
+  "tagline": "离线知识图谱 · 极简备考工具",
+  "theme": "gallery-alabaster",
+  "ratio": "9:16",
+  "fps": 60,
+  "sound": true,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hero-hook",
+      "duration": 2.6,
+      "eyebrow": "产品发布",
+      "headline": "把零散笔记变成\n*可交互知识图谱*",
+      "subheadline": "本地解析 PDF 与 Markdown，每条概念均附原文页码出处。"
+    },
+    {
+      "id": "kinetic",
+      "type": "kinetic-type",
+      "duration": 2.4,
+      "eyebrow": "核心体验",
+      "lines": [
+        "告别翻找",
+        "关联一目了然",
+        "复习效率 *翻倍*"
+      ]
+    },
+    {
+      "id": "metrics",
+      "type": "metrics-reveal",
+      "duration": 2.6,
+      "eyebrow": "实测表现",
+      "headline": "3 秒完成 *全库构建*",
+      "metrics": [
+        { "value": "3", "unit": "秒", "label": "千页资料本地解析" },
+        { "value": "300", "unit": "节点", "label": "单图谱上限控制" },
+        { "value": "100", "unit": "%", "label": "纯离线无网络依赖" }
+      ]
+    },
+    {
+      "id": "steps",
+      "type": "feature-steps",
+      "duration": 2.4,
+      "eyebrow": "三步上手",
+      "headline": "打开网页就能学",
+      "items": [
+        "导入讲义与笔记，自动提取带出处片段",
+        "生成单文件离线网页与自测遮挡复习卡",
+        "一键导出 1080×1440 小红书竖版分享图"
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "cta-outro",
+      "duration": 2.0,
+      "headline": "让每一次整理\n都成为*长期复利*",
+      "cta": "立即免费体验",
+      "subheadline": "支持 macOS 与 Windows · 零第三方依赖"
+    }
+  ]
+}
